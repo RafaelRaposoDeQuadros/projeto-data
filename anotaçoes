@@ -1,0 +1,24 @@
+ pedido_id        data      produto    categoria 
+ cliente_id     cidade        canal  quantidade  
+ preco_unitario     status
+
+
+
+  #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   pedido_id       500 non-null    str    
+ 1   data            500 non-null    str    
+ 2   produto         500 non-null    str    
+ 3   categoria       500 non-null    str    
+ 4   cliente_id      500 non-null    str    
+ 5   cidade          500 non-null    str    
+ 6   canal           500 non-null    str    
+ 7   quantidade      500 non-null    int64  
+ 8   preco_unitario  500 non-null    float64
+ 9   status          500 non-null    str    
+dtypes: float64(1), int64(1), str(8)
+memory usage: 39.2 KB
+None
+<StringArray>
+['concluido', 'CONCLUIDO', 'cancelado', 'Concluido', 'Cancelado']
+Length: 5, dtype: str
