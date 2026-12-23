@@ -21,3 +21,13 @@ def taxa_cancelamento(df):
         return 0
     cancelados = len(df[df["status"] == "cancelado"])
     return cancelados/total
+
+def itens_mais_comprados(df, top=10):
+    return (
+        concluido(df)
+        .groupby("produto")["quantidade"]
+        .sum()
+        .reset_index()
+        .sort_values(by="quantidade", ascending=False)
+        .head(top)
+    )
